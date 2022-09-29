@@ -6,6 +6,8 @@ A félév során egy open source alkalmazást kell elkészíteni csapatokban. A 
 * felhasználó tud CAFF fájlt feltölteni, letölteni, keresni
 * felhasználó tud CAFF fájlhoz megjegyzést hozzáfűzni
 * admin felhasználó tud adatokat módosítani, törölni
+
+![Screenshot from 2022-09-29 15-14-26](https://user-images.githubusercontent.com/26874226/193041145-dd992086-a076-4a5b-9782-bc8e68fe813e.png)
 ## Szerver oldali
 * CAFF formátumot képes feldolgozni
 * CAFF feldolgozást végző komponenst teljesítménymegfontolásokból C/C++ nyelven implementálva
@@ -18,3 +20,9 @@ A félév során egy open source alkalmazást kell elkészíteni csapatokban. A 
 # Levi
 # Robi
 # Máté
+# Tesztelési terv
+A Java backendet Unit tesztek segítségével fogjuk a fejlesztéssel párhuzamosan ellenőrizni. A frontendet manuális teszteléssel és statikus kódanalízissel fogjuk vizsgálni. A natív komponenst pedig fuzzolással fogjuk tesztelni.A kódot IntelliJ IDEA környezetben fogjuk írni, így rendelkezésünkre áll annak eszköztára is.
+
+* Java/SpringBoot backend: JUnit - unit testing
+* C/C++ natív komponens: afl & Valgrind - fuzzing
+* Angular/Typescript frontend: manuális tesztelés & statikus kódanalízis
