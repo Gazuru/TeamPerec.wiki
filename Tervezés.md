@@ -17,7 +17,50 @@ A félév során egy open source alkalmazást kell elkészíteni csapatokban. A 
 * webes felületen használható az alkalmazás
 * Angular/Typescript technológiával implementálva
 # Gábor
-# Levi
+
+# Threat assessment
+
+A threat assessment két nagyobb elemből áll össze: assetek azonosítása és az assetekre leselkedő veszélyek (threat) azonosítása. Az assetek azonosításához elemeznünk kell a rendszer use case-eket, figyelembe véve a biztonsági követelményeket.
+
+## Assetek megállapítása
+A Threat, Risk, Vulnerability Analysis során háromfajta assetet különítünk el:
+* fizikai assetek: A hardver, ahol az adatokat tároljuk és ahol a webszerver fut
+* emberi assetek: a felhasználók és az admin felhasználók
+* logikai assetek: a felhasználók adatai és a CAFF fájlok
+
+![Adatfolyam ábra](https://user-images.githubusercontent.com/61514815/193246404-d38703ed-bb42-4668-932a-44730083af12.png)
+
+*A rendszer adatfolyam ábrája*
+
+
+## Támadó modell kidolgozása
+A támadó modell kidolgozásához számba kell vennünk az egyes assetek potenciális gyengeségeit és az azokra leselkedő veszélyeket. A veszélyforrások rendszerezéséhez segítséget nyújt a STRIDE keretrendszer, melynek elemei a következők:
+* Megszemélyesítés (spoofing)
+* Hamisítás (tampering)
+* Tevékenységek letagadása (repudiation)
+* Információ szivárgás (information disclosure)
+* Szolgáltatás-megtagadás (denial of service)
+* Jogosultsági szint emelése (elevation of privilege)
+
+Megszemélyesítéssel kapcsolatos veszélyek forrása lehet bármelyik külső szereplő, akivel
+interakcióba lépünk: elképzelhető, hogy a támadók adminnak adják ki magát és az ő nevükben próbálnak meg kéréseket intézni a rendszerhez.
+
+Néhány lehetséges támadás:
+* Felhasználók megpróbálnak CAFF fájlokat módosítani, törölni.
+* Felhasználók megpróbálnak hozzáférni más felhasználók személyes adataihoz.
+* Rosszindulatú fájl feltöltése
+
+## Szükséges biztonsági funkcionalitások
+A biztonsági követelmények kielégítéséhez többféle biztonsági funkcionalitást kell megterveznünk, implementálnunk és tesztelnünk. A szükséges biztonsági funkcionalitások listáját a biztonsági követelmények és abuse case-ek elemzésével kaphatjuk meg.
+
+Először is, a rendszer használatához authentikációt kell megvalósítanunk. Mivel a tervezett rendszerrel böngészőn keresztül léphetnek interakcióba a felhasználók, érdemes jelszó alapú authentikációt választani.
+Az egyes tevekénységek csak bizonyos szerepkörbe tartozó felhasználók számára
+elérhetőek, ezért a tevekénységek elvégzése előtt ellenőriznünk kell, hogy az adott felhasználó jogosult-e. Ehhez szerep alapú autorizációs mechanizmust kell implementálnunk.
+
+A felhasználók személyes adatait és az autentikációhoz szükséges jelszót védenünk kell
+szivárgás és illetéktelen hozzáférés ellen. Ezért a személyes adatokat titkosítanunk kell tárolás és átvitel során, a jelszavakat pedig biztonságosan kell tárolnunk. A
+felhasználói fiókok biztonságához jelszó policy-t dolgozhatunk ki.
+
 # Robi
 # Máté
 # Tesztelési terv
