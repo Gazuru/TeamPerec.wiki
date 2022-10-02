@@ -62,7 +62,29 @@ szivárgás és illetéktelen hozzáférés ellen. Ezért a személyes adatokat 
 felhasználói fiókok biztonságához jelszó policy-t dolgozhatunk ki.
 
 # Robi
-# Máté
+# A rendszer viselkedése
+
+## Regisztráció
+![regisztráció_viselkedési_ábra](https://user-images.githubusercontent.com/61122922/193462346-e6375fbe-6cd2-4bd8-aeb5-c40f72b9718c.png)
+
+## Bejelentkezés
+![bejelentkezés_viselkedési_ábra](https://user-images.githubusercontent.com/61122922/193462421-fec3db38-87e9-4b06-bea8-3ba56da5890b.png)
+
+## Adatmódosítás
+![adatmódosítás_viselkedési_ábra](https://user-images.githubusercontent.com/61122922/193462529-ed1a0fe4-c55f-4ecf-978a-c1e619c434cf.png)
+
+## Adattörlés
+![adattörlés_viselkedési_ábra](https://user-images.githubusercontent.com/61122922/193462612-1feee438-0ae6-49d2-a1d9-0350a981319d.png)
+
+## Képek böngészése
+![képek_böngészése_viselkedési_ábra](https://user-images.githubusercontent.com/61122922/193462701-9e7e93e8-48f2-452f-9108-458d36dd74c7.png)
+
+## Kép feltöltése
+![kép_feltöltése_viselkedési_ábra](https://user-images.githubusercontent.com/61122922/193462750-228927af-3d87-4a43-b257-c735f58bde7e.png)
+
+## Kép letöltése
+![kép_letöltése_viselkedési_ábra](https://user-images.githubusercontent.com/61122922/193462787-a9134cf2-cada-45b4-8380-eb04d0ca1c6b.png)
+
 # Tesztelési terv
 A Java backendet Unit tesztek segítségével fogjuk a fejlesztéssel párhuzamosan ellenőrizni. A frontendet manuális teszteléssel és statikus kódanalízissel fogjuk vizsgálni. A natív komponenst pedig fuzzolással fogjuk tesztelni.A kódot IntelliJ IDEA környezetben fogjuk írni, így rendelkezésünkre áll annak eszköztára is.
 
