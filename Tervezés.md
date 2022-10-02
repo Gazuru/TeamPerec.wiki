@@ -89,7 +89,48 @@ A felhasználók személyes adatait és az autentikációhoz szükséges jelszó
 szivárgás és illetéktelen hozzáférés ellen. Ezért a személyes adatokat titkosítanunk kell tárolás és átvitel során, a jelszavakat pedig biztonságosan kell tárolnunk. A
 felhasználói fiókok biztonságához jelszó policy-t dolgozhatunk ki.
 
-# Robi
+# Architektúra
+A feladat megoldásához külön szerveroldali és kliensoldali fejlesztés is fog zajlani. Alapvetően kliens-szerver architektúrát fogunk alkalmazni.
+
+A backend Spring Boot technológiát használ, amivel egy Angular kliens fog kommunikálni REST API-n keresztül.
+
+Az endpointok közötti kommunikáció titkosított csatornán keresztül fog folyni, HTTPS-t alkalmazva lesz megvalósítva, ezáltal megakadályozva azt, hogy az átfolyó adatforgalom támadók által lehallgatható legyen.
+
+Az adatok egy MySQL adatbázisban lesznek tárolva. A CAFF fájlokat egy natív C++ komponens fogja feldolgozni performancia okokból kifolyólag.
+
+Az architektúra az alábbi komponens diagrammal jól ábrázolható:
+
+![image](https://user-images.githubusercontent.com/61599614/193464129-fc78aad7-2d08-4fb8-8732-806a50db30b6.png)
+
+Összesen 12 interfész érhető el:
+
+- Regisztráció
+    - Ezen keresztül történik a felhasználók regisztrálása.
+- Bejelentkezés
+    - Ezen keresztül történik a felhasználók bejelentkezése.
+- Kijelentkezés
+    - Ezen keresztül történik a felhasználók kijelentkezése.
+- CAFF feltöltés
+    - Ezen keresztül tölthetünk fel saját CAFF file-okat.
+- CAFF letöltés
+    - Ezen keresztül tölthetünk le CAFF file-okat a szerverről.
+- CAFF böngészés
+    - Ezen keresztül böngészhetjük a szerveren elérhető CAFF fájlokat animációkként.
+- CAFF megjegyzés írás
+    - Ezen keresztül írhatunk megjegyzéseket a szerveren látott CAFF fájlokhoz.
+- Felhasználói adatok lekérdezése
+    - Ezen keresztül kérdezhetjük le a felhasználókat. Csak admin által meghívható.
+- Felhasználói adatok módosítása
+    - Ezen keresztül módosíthatjuk a felhasználók adatait. Csak admin által meghívható.
+- CAFF törlése
+    - Ezen keresztül törölhetünk CAFF fájlokat a szerverről. Csak admin által meghívható.
+- CAFF megjegyzés törlése
+    - Ezen keresztül törölhetünk CAFF fájlokhoz fűzött megjegyzéseket a szerverről. Csak admin által meghívható.
+- Felhasználó törlése
+    - Ezen keresztül törölhetünk regisztrált felhasználókat a szerverről. Csak admin által meghívható.
+
+
+
 # A rendszer viselkedése
 
 ## Regisztráció
