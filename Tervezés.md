@@ -105,7 +105,7 @@ felhasználói fiókok biztonságához jelszó policy-t dolgozhatunk ki.
 ![adattörlés_viselkedési_ábra](https://user-images.githubusercontent.com/61122922/193462612-1feee438-0ae6-49d2-a1d9-0350a981319d.png)
 
 ## Képek böngészése
-![képek_böngészése_viselkedési_ábra](https://user-images.githubusercontent.com/61122922/193462701-9e7e93e8-48f2-452f-9108-458d36dd74c7.png)
+![képek_böngészése_viselkedési_ábra](https://user-images.githubusercontent.com/61122922/193464075-cb1448f4-36fe-4291-ae8e-d2daf12ab3ea.png)
 
 ## Kép feltöltése
 ![kép_feltöltése_viselkedési_ábra](https://user-images.githubusercontent.com/61122922/193462750-228927af-3d87-4a43-b257-c735f58bde7e.png)
