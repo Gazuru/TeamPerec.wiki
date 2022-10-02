@@ -16,7 +16,31 @@ A félév során egy open source alkalmazást kell elkészíteni csapatokban. A 
 ## Kliens oldali
 * webes felületen használható az alkalmazás
 * Angular/Typescript technológiával implementálva
-# Gábor
+
+# Biztonsági követelmények és célok
+
+## Bizalmasság - Confidentiality
+- A felhasználók adatait, letöltéseit/vásárlásait kizárólag saját maguk, illetve az adminisztrátorok láthatják.
+- A felhasználók a feltöltött képeket kizárólag előnézet módban tekinthetik meg a vásárlás pillanatáig, amikor viszont letölthetik azt.
+- Az adminisztrátorok minden feltöltött képet, és minden naplófájlt megtekinthetnek.
+
+## Integritás - Integrity
+- A felhasználók csak a saját személyes adataikat tudják módosítani.
+- Az adminisztrátorok törölhetnek, vagy módosíthatnak minden felhasználó által feltöltött képet.
+- Az adminisztrátorok módosíthatják bármely felhasználó személyes adatait.
+
+## Elérhetőség - Availability
+Alapvetően a rendszer összes funkciója elérhető a jogosult felhasználóknak. Eszerint:
+- A felhasználók bármikor regisztrálhatnak, tölthetnek fel-, illetve le képeket, és fűzhetnek hozzászólást egy-egy képhez.
+- Az adminisztrátorok bármikor módosíthatják a felhasználók személyes adatait, vagy az általuk feltöltött képeket.
+- Az adminisztrátorok bármikor törölhetik a felhasználók által feltöltött képeket.
+
+## Autentikáció - Authentication
+- A felhasználóknak regisztrálniuk, majd bejelentkezniük szükséges a webshop funkcióinak eléréséhez.
+- Az adminisztrátorok szintén bejelentkezés után érhetik el a jogosultságaiknak megfelelő funkciókat.
+
+## Auditálás - Auditing
+- A felhasználók, adminisztrátorok által végzett tevékenységeket naplózni kell.
 
 # Threat assessment
 
