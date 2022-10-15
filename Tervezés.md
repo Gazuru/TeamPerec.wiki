@@ -25,9 +25,9 @@ A webáruház felhasználók, illetve adminisztrátorok általi használatnak le
 ***
 A webáruház biztonsági követelményei CIA, illetve AAA kategóriákra bontva az alább következőek:
 ## Bizalmasság - Confidentiality
-- A felhasználók adatait, letöltéseit/vásárlásait kizárólag saját maguk, illetve az adminisztrátorok láthatják.
-- A felhasználók a feltöltött képeket kizárólag előnézet módban tekinthetik meg a vásárlás pillanatáig, amikor viszont letölthetik azt.
-- Az adminisztrátorok minden feltöltött képet, és minden naplófájlt megtekinthetnek.
+- A felhasználók adatait, letöltéseit kizárólag saját maguk, illetve az adminisztrátorok láthatják.
+- A felhasználók a feltöltött képeket kizárólag előnézet módban tekinthetik meg a letöltés pillanatáig.
+- Az adminisztrátorok minden naplófájlt megtekinthetnek.
 
 ## Integritás - Integrity
 - A felhasználók csak a saját személyes adataikat tudják módosítani.
