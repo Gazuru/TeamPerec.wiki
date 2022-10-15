@@ -18,10 +18,9 @@ A félév során egy open source alkalmazást kell elkészíteni csapatokban. A 
 * Angular/Typescript technológiával implementálva
 
 # Biztonsági követelmények és célok
-A webáruház felhasználók, illetve adminisztrátorok általi használatnak lesz kitéve. Ezen tevékenységeket nincs lehetőségünk befolyásolni, ez pedig így biztonsági kérdést jelent. Ez az alábbi ábrán piros nyíllal van feltüntetve.
+A webáruház felhasználók, illetve adminisztrátorok általi használatnak lesz kitéve. Ezen tevékenységeket nincs lehetőségünk befolyásolni, ez pedig így biztonsági kérdést jelent. Ez az alábbi ábrán piros szaggatott vonallal van feltüntetve.
 ***
-![Biztonsági kockázatok ábra](https://user-images.githubusercontent.com/48316403/193464151-db98f610-7c36-4a97-95d0-d722452a41f8.png)
-
+![Biztonsági kockázatok ábra](https://user-images.githubusercontent.com/48316403/195985323-c4fb6c6f-500f-4684-8637-282615614cc7.png)
 ***
 A webáruház biztonsági követelményei CIA, illetve AAA kategóriákra bontva az alább következőek:
 ## Bizalmasság - Confidentiality
