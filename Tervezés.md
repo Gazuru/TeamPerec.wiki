@@ -36,7 +36,7 @@ A webáruház biztonsági követelményei CIA, illetve AAA kategóriákra bontva
 ## Elérhetőség - Availability
 Alapvetően a rendszer összes funkciója elérhető a jogosult felhasználóknak. Eszerint:
 - A felhasználók bármikor regisztrálhatnak, tölthetnek fel-, illetve le képeket, és fűzhetnek hozzászólást egy-egy képhez.
-- Az adminisztrátorok bármikor módosíthatják a felhasználók személyes adatait, vagy az általuk feltöltött képeket.
+- Az adminisztrátorok bármikor módosíthatják a felhasználók által feltöltött képeket.
 - Az adminisztrátorok bármikor törölhetik a felhasználók által feltöltött képeket.
 
 ## Autentikáció - Authentication
