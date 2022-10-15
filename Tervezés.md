@@ -85,8 +85,13 @@ Az egyes tevekénységek csak bizonyos szerepkörbe tartozó felhasználók szá
 elérhetőek, ezért a tevekénységek elvégzése előtt ellenőriznünk kell, hogy az adott felhasználó jogosult-e. Ehhez szerep alapú autorizációs mechanizmust kell implementálnunk.
 
 A felhasználók személyes adatait és az autentikációhoz szükséges jelszót védenünk kell
-szivárgás és illetéktelen hozzáférés ellen. Ezért a személyes adatokat titkosítanunk kell tárolás és átvitel során, a jelszavakat pedig biztonságosan kell tárolnunk. A
+szivárgás és illetéktelen hozzáférés ellen. Ezért a jelszavakat pedig biztonságosan kell tárolnunk. A
 felhasználói fiókok biztonságához jelszó policy-t dolgozhatunk ki.
+
+A jelszó policy:
+* Legyen benne legalább egy darab nagybetű
+* Legyen benne legalább egy darab speciális karakter
+* Legalább 8 karakter hosszúnak kell lennie
 
 # Architektúra
 A feladat megoldásához külön szerveroldali és kliensoldali fejlesztés is fog zajlani. Alapvetően kliens-szerver architektúrát fogunk alkalmazni.
