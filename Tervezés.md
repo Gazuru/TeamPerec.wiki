@@ -144,7 +144,7 @@ Az architektúra az alábbi komponens diagrammal jól ábrázolható:
 ![bejelentkezés_viselkedési_ábra](https://user-images.githubusercontent.com/61122922/193462421-fec3db38-87e9-4b06-bea8-3ba56da5890b.png)
 
 ## Adatmódosítás
-![adatmódosítás_viselkedési_ábra](https://user-images.githubusercontent.com/61122922/193462529-ed1a0fe4-c55f-4ecf-978a-c1e619c434cf.png)
+![adatmódosítás_viselkedési_ábra](https://user-images.githubusercontent.com/61122922/195986118-578a8f15-09ab-46b6-a3ea-3f3e9c2beb88.png)
 
 ## Adattörlés
 ![adattörlés_viselkedési_ábra](https://user-images.githubusercontent.com/61122922/193462612-1feee438-0ae6-49d2-a1d9-0350a981319d.png)
