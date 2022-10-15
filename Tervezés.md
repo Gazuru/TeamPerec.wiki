@@ -104,7 +104,7 @@ Az adatok egy MySQL adatbázisban lesznek tárolva. A CAFF fájlokat egy natív 
 
 Az architektúra az alábbi komponens diagrammal jól ábrázolható:
 
-![image](https://user-images.githubusercontent.com/61599614/193464129-fc78aad7-2d08-4fb8-8732-806a50db30b6.png)
+![image](https://user-images.githubusercontent.com/61599614/195986161-1101b5b4-d7eb-4f8d-8d19-08fde99bd113.png)
 
 Összesen 12 interfész érhető el:
 
@@ -124,14 +124,10 @@ Az architektúra az alábbi komponens diagrammal jól ábrázolható:
     - Ezen keresztül írhatunk megjegyzéseket a szerveren látott CAFF fájlokhoz.
 - Felhasználói adatok lekérdezése
     - Ezen keresztül kérdezhetjük le a felhasználókat. Csak admin által meghívható.
-- Felhasználói adatok módosítása
-    - Ezen keresztül módosíthatjuk a felhasználók adatait. Csak admin által meghívható.
 - CAFF törlése
     - Ezen keresztül törölhetünk CAFF fájlokat a szerverről. Csak admin által meghívható.
 - CAFF megjegyzés törlése
     - Ezen keresztül törölhetünk CAFF fájlokhoz fűzött megjegyzéseket a szerverről. Csak admin által meghívható.
-- Felhasználó törlése
-    - Ezen keresztül törölhetünk regisztrált felhasználókat a szerverről. Csak admin által meghívható.
 
 
 
