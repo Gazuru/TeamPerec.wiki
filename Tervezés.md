@@ -30,9 +30,8 @@ A webáruház biztonsági követelményei CIA, illetve AAA kategóriákra bontva
 - Az adminisztrátorok minden naplófájlt megtekinthetnek.
 
 ## Integritás - Integrity
-- A felhasználók csak a saját személyes adataikat tudják módosítani.
 - Az adminisztrátorok törölhetnek, vagy módosíthatnak minden felhasználó által feltöltött képet.
-- Az adminisztrátorok módosíthatják bármely felhasználó személyes adatait.
+- Az adminisztrátorok törölhetnek minden felhasználó által képhez fűzött kommentet.
 
 ## Elérhetőség - Availability
 Alapvetően a rendszer összes funkciója elérhető a jogosult felhasználóknak. Eszerint:
