@@ -108,6 +108,7 @@ Az adatok egy MySQL adatbázisban lesznek tárolva. A CAFF fájlokat egy natív 
 Az architektúra az alábbi komponens diagrammal jól ábrázolható:
 
 ![image](https://user-images.githubusercontent.com/61599614/196409911-85a59d24-f22e-46ab-bd83-b9167809f201.png)
+*image_caption*
 
 Összesen 12 interfész érhető el:
 
