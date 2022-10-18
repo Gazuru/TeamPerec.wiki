@@ -6,10 +6,13 @@ A félév során egy open source alkalmazást kell elkészíteni csapatokban. A 
 * felhasználó tud CAFF fájlt feltölteni, letölteni, keresni
 * felhasználó tud CAFF fájlhoz megjegyzést hozzáfűzni
 * admin felhasználó tud adatokat módosítani, törölni
+<p align = "center">
+<img src="https://user-images.githubusercontent.com/26874226/196366646-62513fc5-5ca6-4fde-a646-608c348d7fac.png")>
+</p>
+<p align = "center">
+<i>1. ábra - A rendszer use-case diagramja </i>
+</p>
 
-![image](https://user-images.githubusercontent.com/26874226/196366646-62513fc5-5ca6-4fde-a646-608c348d7fac.png)
-
-*A rendszer use-case diagramja*
 ## Szerver oldali
 * CAFF formátumot képes feldolgozni
 * CAFF feldolgozást végző komponenst teljesítménymegfontolásokból C/C++ nyelven implementálva
