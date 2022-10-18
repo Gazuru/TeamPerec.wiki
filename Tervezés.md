@@ -159,4 +159,4 @@ A Java backendet Unit tesztek segítségével fogjuk a fejlesztéssel párhuzamo
 
 * Java/SpringBoot backend: JUnit - unit testing
 * C/C++ natív komponens: afl & Valgrind - fuzzing
-* Angular/Typescript frontend: manuális tesztelés, static analysis
+* Angular/Typescript frontend: manuális tesztelés
