@@ -7,7 +7,7 @@ A félév során egy open source alkalmazást kell elkészíteni csapatokban. A 
 * felhasználó tud CAFF fájlhoz megjegyzést hozzáfűzni
 * admin felhasználó tud adatokat módosítani, törölni
 <p align = "center">
-<img src="https://user-images.githubusercontent.com/26874226/196366646-62513fc5-5ca6-4fde-a646-608c348d7fac.png")>
+<img src="https://user-images.githubusercontent.com/26874226/196366646-62513fc5-5ca6-4fde-a646-608c348d7fac.png">
 </p>
 <p align = "center">
 <i>1. ábra - A rendszer use-case diagramja </i>
@@ -25,9 +25,13 @@ A félév során egy open source alkalmazást kell elkészíteni csapatokban. A 
 # Biztonsági követelmények és célok
 A webáruház felhasználók, illetve adminisztrátorok általi használatnak lesz kitéve. Ezen tevékenységeket nincs lehetőségünk befolyásolni, ez pedig így biztonsági kérdést jelent. Ez az alábbi ábrán piros szaggatott vonallal van feltüntetve.
 
-![Biztonsági kockázatok ábra](https://user-images.githubusercontent.com/48316403/195985363-f5d1e43a-07f7-4b42-ab6c-7863a52220bc.png)
+<p align = "center">
+<img src="https://user-images.githubusercontent.com/48316403/195985363-f5d1e43a-07f7-4b42-ab6c-7863a52220bc.png">
+</p>
 
-*A rendszer tevékenységei leegyszerűsítve*
+<p align = "center">
+<i>2. ábra - A rendszer tevékenységei leegyszerűsítve </i>
+</p>
 
 A webáruház biztonsági követelményei CIA, illetve AAA kategóriákra bontva az alább következőek:
 ## Bizalmasság - Confidentiality
@@ -115,7 +119,10 @@ Az adatok egy MySQL adatbázisban lesznek tárolva. A CAFF fájlokat egy natív 
 
 Az architektúra az alábbi komponens diagrammal jól ábrázolható:
 
-![image](https://user-images.githubusercontent.com/61599614/196409911-85a59d24-f22e-46ab-bd83-b9167809f201.png)
+<p align = "center">
+<img src="https://user-images.githubusercontent.com/61599614/196409911-85a59d24-f22e-46ab-bd83-b9167809f201.png">
+</p>
+
 <p align = "center">
 <i>4. ábra - Komponens diagram és UMLsec </i>
 </p>
