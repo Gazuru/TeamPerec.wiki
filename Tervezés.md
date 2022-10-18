@@ -166,7 +166,7 @@ Az architektúra az alábbi komponens diagrammal jól ábrázolható:
 <i>7. ábra - Adatmódosítás szekvenciadiagram </i>
 </p>
 
-![adattörlés_viselkedési_ábra](https://user-images.githubusercontent.com/61122922/196511102-07616219-15a1-4298-983a-228b075ef762.png)
+![adattörlés_viselkedési_ábra](https://user-images.githubusercontent.com/61122922/196515413-41e3610d-6fff-4ca6-8d52-c9096b54453f.png)
 <p align = "center">
 <i>8. ábra - Adattörlés szekvenciadiagram </i>
 </p>
