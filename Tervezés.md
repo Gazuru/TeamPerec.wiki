@@ -118,17 +118,14 @@ Az architektúra az alábbi komponens diagrammal jól ábrázolható:
     - Ezen keresztül tölthetünk fel saját CAFF file-okat.
 - CAFF letöltés
     - Ezen keresztül tölthetünk le CAFF file-okat a szerverről.
-- CAFF böngészés
-    - Ezen keresztül böngészhetjük a szerveren elérhető CAFF fájlokat animációkként.
+- CAFF keresés
+    - Ezen keresztül kereshetjük a szerveren elérhető CAFF fájlokat.
 - CAFF megjegyzés írás
     - Ezen keresztül írhatunk megjegyzéseket a szerveren látott CAFF fájlokhoz.
-- Felhasználói adatok lekérdezése
-    - Ezen keresztül kérdezhetjük le a felhasználókat. Csak admin által meghívható.
-- CAFF törlése
-    - Ezen keresztül törölhetünk CAFF fájlokat a szerverről. Csak admin által meghívható.
-- CAFF megjegyzés törlése
-    - Ezen keresztül törölhetünk CAFF fájlokhoz fűzött megjegyzéseket a szerverről. Csak admin által meghívható.
-
+- Felhasználó törlése
+    - Ezen keresztül törölhetjük a felhasználókat. Csak admin által meghívható.
+- Felhasználó módosítása
+    - Ezen keresztül módosíthatjuk a felhasználókat. Csak admin által meghívható.
 
 
 # A rendszer viselkedése
