@@ -7,7 +7,7 @@ A félév során egy open source alkalmazást kell elkészíteni csapatokban. A 
 * felhasználó tud CAFF fájlhoz megjegyzést hozzáfűzni
 * admin felhasználó tud adatokat módosítani, törölni
 
-![Screenshot from 2022-09-29 15-14-26](https://user-images.githubusercontent.com/26874226/193041145-dd992086-a076-4a5b-9782-bc8e68fe813e.png)
+![image](https://user-images.githubusercontent.com/26874226/196366646-62513fc5-5ca6-4fde-a646-608c348d7fac.png)
 ## Szerver oldali
 * CAFF formátumot képes feldolgozni
 * CAFF feldolgozást végző komponenst teljesítménymegfontolásokból C/C++ nyelven implementálva
