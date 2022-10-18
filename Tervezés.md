@@ -151,26 +151,40 @@ Az architektúra az alábbi komponens diagrammal jól ábrázolható:
 
 # A rendszer viselkedése
 
-## Regisztráció
-![regisztráció_viselkedési_ábra](https://user-images.githubusercontent.com/61122922/193462346-e6375fbe-6cd2-4bd8-aeb5-c40f72b9718c.png)
+![regisztráció_viselkedési_ábra](https://user-images.githubusercontent.com/61122922/196510350-a67362fe-07d6-481a-8b45-7a27c20b2a7e.png)
+<p align = "center">
+<i>5. ábra - Regisztráció szekvenciadiagram </i>
+</p>
+ 
+![bejelentkezés_viselkedési_ábra](https://user-images.githubusercontent.com/61122922/196510559-c559805c-020c-4f26-9ee0-35f9167c090b.png)
+<p align = "center">
+<i>6. ábra - Bejelentkezés szekvenciadiagram </i>
+</p>
 
-## Bejelentkezés
-![bejelentkezés_viselkedési_ábra](https://user-images.githubusercontent.com/61122922/193462421-fec3db38-87e9-4b06-bea8-3ba56da5890b.png)
+![adatmódosítás_viselkedési_ábra](https://user-images.githubusercontent.com/61122922/196510697-5c78f5a4-c3e7-44b9-858c-955f1025d90b.png)
+<p align = "center">
+<i>7. ábra - Adatmódosítás szekvenciadiagram </i>
+</p>
 
-## Adatmódosítás
-![adatmódosítás_viselkedési_ábra](https://user-images.githubusercontent.com/61122922/195986118-578a8f15-09ab-46b6-a3ea-3f3e9c2beb88.png)
+![adattörlés_viselkedési_ábra](https://user-images.githubusercontent.com/61122922/196511102-07616219-15a1-4298-983a-228b075ef762.png)
+<p align = "center">
+<i>8. ábra - Adattörlés szekvenciadiagram </i>
+</p>
+ 
+![képek_böngészése_viselkedési_ábra](https://user-images.githubusercontent.com/61122922/196511564-44d36d8b-5764-43cb-a66b-74b2f4dc6d88.png)
+<p align = "center">
+<i>9. ábra - Képek böngészése szekvenciadiagram </i>
+</p>
 
-## Adattörlés
-![adattörlés_viselkedési_ábra](https://user-images.githubusercontent.com/61122922/195986187-44f7e644-1c30-40db-ae79-cfa8a82c6fc9.png)
-
-## Képek böngészése
-![képek_böngészése_viselkedési_ábra](https://user-images.githubusercontent.com/61122922/195986370-42498cd2-c344-49e7-a430-01aec36f03d5.png)
-
-## Kép feltöltése
-![kép_feltöltése_viselkedési_ábra](https://user-images.githubusercontent.com/61122922/193462750-228927af-3d87-4a43-b257-c735f58bde7e.png)
-
-## Kép letöltése
-![kép_letöltése_viselkedési_ábra](https://user-images.githubusercontent.com/61122922/193462787-a9134cf2-cada-45b4-8380-eb04d0ca1c6b.png)
+![kép_feltöltése_viselkedési_ábra](https://user-images.githubusercontent.com/61122922/196512609-fa49de29-e5c2-465c-9391-9b441c1dcb72.png)
+<p align = "center">
+<i>10. ábra - Kép feltöltése szekvenciadiagram </i>
+</p>
+ 
+![kép_letöltése_viselkedési_ábra](https://user-images.githubusercontent.com/61122922/196513947-067f3fe0-44a2-48ad-aec4-a960071316c4.png)
+<p align = "center">
+<i>11. ábra - Kép letöltése szekvenciadiagram </i>
+</p>
 
 # Tesztelési terv
 A Java backendet Unit tesztek segítségével fogjuk a fejlesztéssel párhuzamosan ellenőrizni. A frontendet manuális teszteléssel fogjuk vizsgálni. A natív komponenst pedig fuzzolással fogjuk tesztelni. Tesztelés során mindig olyan ember teszteli az adott függvényt, modult, komponenst, aki annak fejlesztésben nem vett részt. A kódot IntelliJ IDEA környezetben fogjuk írni, így rendelkezésünkre áll annak eszköztára is. Törekedünk az adott programnyelv kódolási standardjeinek, best-practice-einek betartására. SonarLint-et fogunk használni a Typescript, C++ és a Java kód minőségének javításához, statikus analíziséhez. Továbbá segítségünkre lesz még a Postman alkalmazás is, mind a frontend mind a backend oldalon.
