@@ -61,9 +61,9 @@ A Threat, Risk, Vulnerability Analysis során háromfajta assetet különítünk
 * logikai assetek: a felhasználók adatai és a CAFF fájlok
 
 ![Adatfolyam ábra](https://user-images.githubusercontent.com/61514815/193246404-d38703ed-bb42-4668-932a-44730083af12.png)
-
-*A rendszer adatfolyam ábrája*
-
+<p align = "center">
+<i>3. ábra - A rendszer adatfolyam ábrája </i>
+</p>
 
 ## Támadó modell kidolgozása
 A támadó modell kidolgozásához számba kell vennünk az egyes assetek potenciális gyengeségeit és az azokra leselkedő veszélyeket. A veszélyforrások rendszerezéséhez segítséget nyújt a STRIDE keretrendszer, melynek elemei a következők:
