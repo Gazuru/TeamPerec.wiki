@@ -21,9 +21,11 @@ A félév során egy open source alkalmazást kell elkészíteni csapatokban. A 
 
 # Biztonsági követelmények és célok
 A webáruház felhasználók, illetve adminisztrátorok általi használatnak lesz kitéve. Ezen tevékenységeket nincs lehetőségünk befolyásolni, ez pedig így biztonsági kérdést jelent. Ez az alábbi ábrán piros szaggatott vonallal van feltüntetve.
-***
+
 ![Biztonsági kockázatok ábra](https://user-images.githubusercontent.com/48316403/195985363-f5d1e43a-07f7-4b42-ab6c-7863a52220bc.png)
-***
+
+*A rendszer tevékenységei leegyszerűsítve*
+
 A webáruház biztonsági követelményei CIA, illetve AAA kategóriákra bontva az alább következőek:
 ## Bizalmasság - Confidentiality
 - A felhasználók adatait, letöltéseit kizárólag saját maguk, illetve az adminisztrátorok láthatják.
