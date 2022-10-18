@@ -60,8 +60,8 @@ A Threat, Risk, Vulnerability Analysis során háromfajta assetet különítünk
 * emberi assetek: a felhasználók és az admin felhasználók
 * logikai assetek: a felhasználók adatai és a CAFF fájlok
 
-![Adatfolyam ábra](https://user-images.githubusercontent.com/61514815/193246404-d38703ed-bb42-4668-932a-44730083af12.png)
 <p align = "center">
+![Adatfolyam ábra](https://user-images.githubusercontent.com/61514815/193246404-d38703ed-bb42-4668-932a-44730083af12.png)
 <i>3. ábra - A rendszer adatfolyam ábrája </i>
 </p>
 
