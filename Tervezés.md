@@ -155,8 +155,8 @@ Az architektúra az alábbi komponens diagrammal jól ábrázolható:
 ![kép_letöltése_viselkedési_ábra](https://user-images.githubusercontent.com/61122922/193462787-a9134cf2-cada-45b4-8380-eb04d0ca1c6b.png)
 
 # Tesztelési terv
-A Java backendet Unit tesztek segítségével fogjuk a fejlesztéssel párhuzamosan ellenőrizni. A frontendet manuális teszteléssel fogjuk vizsgálni. A natív komponenst pedig fuzzolással fogjuk tesztelni. A kódot IntelliJ IDEA környezetben fogjuk írni, így rendelkezésünkre áll annak eszköztára is. SonarLint-et fogunk használni a Typescript és a Java kód minőségének javításához. Tesztelés során mindig olyan ember teszteli az adott függvényt, modult, komponenst, aki annak fejlesztésben nem vett részt. Továbbá segítségünkre lesz még a Postman alkalmazás is, mind a frontend mind a backend oldalon.
+A Java backendet Unit tesztek segítségével fogjuk a fejlesztéssel párhuzamosan ellenőrizni. A frontendet manuális teszteléssel fogjuk vizsgálni. A natív komponenst pedig fuzzolással fogjuk tesztelni. Tesztelés során mindig olyan ember teszteli az adott függvényt, modult, komponenst, aki annak fejlesztésben nem vett részt. A kódot IntelliJ IDEA környezetben fogjuk írni, így rendelkezésünkre áll annak eszköztára is. Törekedünk az adott programnyelv kódolási standardjeinek, best-practice-einek betartására. SonarLint-et fogunk használni a Typescript és a Java kód minőségének javításához, statikus analíziséhez. Továbbá segítségünkre lesz még a Postman alkalmazás is, mind a frontend mind a backend oldalon.
 
 * Java/SpringBoot backend: JUnit - unit testing
 * C/C++ natív komponens: afl & Valgrind - fuzzing
-* Angular/Typescript frontend: manuális tesztelés
+* Angular/Typescript frontend: manuális tesztelés, static analysis
