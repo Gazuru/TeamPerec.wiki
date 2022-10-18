@@ -8,6 +8,8 @@ A félév során egy open source alkalmazást kell elkészíteni csapatokban. A 
 * admin felhasználó tud adatokat módosítani, törölni
 
 ![image](https://user-images.githubusercontent.com/26874226/196366646-62513fc5-5ca6-4fde-a646-608c348d7fac.png)
+
+*A rendszer use-case diagramja*
 ## Szerver oldali
 * CAFF formátumot képes feldolgozni
 * CAFF feldolgozást végző komponenst teljesítménymegfontolásokból C/C++ nyelven implementálva
@@ -153,8 +155,8 @@ Az architektúra az alábbi komponens diagrammal jól ábrázolható:
 ![kép_letöltése_viselkedési_ábra](https://user-images.githubusercontent.com/61122922/193462787-a9134cf2-cada-45b4-8380-eb04d0ca1c6b.png)
 
 # Tesztelési terv
-A Java backendet Unit tesztek segítségével fogjuk a fejlesztéssel párhuzamosan ellenőrizni. A frontendet manuális teszteléssel és statikus kódanalízissel fogjuk vizsgálni. A natív komponenst pedig fuzzolással fogjuk tesztelni.A kódot IntelliJ IDEA környezetben fogjuk írni, így rendelkezésünkre áll annak eszköztára is.
+A Java backendet Unit tesztek segítségével fogjuk a fejlesztéssel párhuzamosan ellenőrizni. A frontendet manuális teszteléssel fogjuk vizsgálni. A natív komponenst pedig fuzzolással fogjuk tesztelni. A kódot IntelliJ IDEA környezetben fogjuk írni, így rendelkezésünkre áll annak eszköztára is. SonarLint-et fogunk használni a Typescript és a Java kód minőségének javításához. Tesztelés során mindig olyan ember teszteli az adott függvényt, modult, komponenst, aki annak fejlesztésben nem vett részt. Továbbá segítségünkre lesz még a Postman alkalmazás is, mind a frontend mind a backend oldalon.
 
 * Java/SpringBoot backend: JUnit - unit testing
 * C/C++ natív komponens: afl & Valgrind - fuzzing
-* Angular/Typescript frontend: manuális tesztelés & statikus kódanalízis
+* Angular/Typescript frontend: manuális tesztelés
