@@ -20,7 +20,14 @@ Ezt követően GUI vagy CLI segítségével csatlakozni kell a szerverre és lé
 
 `CREATE DATABASE "testdb";`
 
+Admin jogosultság a backend futtatása után adható, a user_roles táblázatban a megfelelő user_id-hoz tartozó role_id, a roles táblázatban található ROLE_ADMIN id-jával ekvivalenssé tételével.
 
+A backend futtatásához a következő függőségekre van szükség, ehhez a linkekre kattintva érhető el dokumentáció.
+- [Java JDK 18](https://jdk.java.net/19/)
+- [Maven](https://maven.apache.org/download.cgi)
+
+Ezek megléte után futtatható a backend a következő parancsokat kiadva a /backend mappában.
+- `??`
 
 ### Megvalósítás
 
