@@ -80,3 +80,15 @@ Az elkészült nézetek közül néhány az alábbi screenshotokon látható.
 Frontend releváns részei (inputok megfelelő validációja, megfelelő működés, file le- és feltöltés) manuális tesztelésen estek át. Ez az implementáció során folyamatosan, valamint a teljes frontend elkészülésekor történt.
 ## [Dinamikus toolok](https://github.com/Gazuru/TeamPerec/wiki/Nat%C3%ADv-CAFF-parser-dokument%C3%A1ci%C3%B3)
 A linken található bővebb leírása a dimanikus toolok használatának.
+## Integrációs tesztek
+A Spring szerveroldalon készültek integrációs tesztek, melyekkel a rendszer alapvető funkcionalitásainak működését validáljuk. Az egyes tesztesetek kiválasztásához az szoftver által teljesítendő legszükségesebb funkciókat vizsgáltuk meg. Ezek a következők:
+* Egy felhasználó által kiválasztott CAFF file feltöltése a szerverre
+* A szerveren tárolt CAFF fájlok lekérdezése
+* Keresés a megvalósított szűrök segítéségvel
+* Adott id alapján történő CAFF lekérdezés
+* Adott felhasználó összes CAFF fájlának lekérdezése
+* CAFF fájlok letöltése
+* CAFF entitás törlése a szerverről
+* CAFF-hoz komment létrehozás
+* Kommentek törlése
+A tesztek megvalósításához a RESTAssured könyvtárat használjuk, amely hasznos segédfüggvényeket biztosít integrációs tesztek írásához Java környezetben. Az tesztek nem a MySQL adatbázist használják, hanem egy in-memory H2 adatbázist. Az egyes tesztek előtt egy inticializációs lépés fut le, ahol a bejelentkezési folyamat zajlik le.
