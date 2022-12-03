@@ -38,7 +38,16 @@ Ezek megléte esetén futtatható a frontend az alábbi parancsok kiadásával a
 ### Megvalósítás
 A frontend Angular 14-es verziójával készült el. Fejlesztés során szemelőtt tartottuk az Angular konvenciókat és paradigmákat. Ezen kívül a logikus és magától értetődő felület megvalósítása is célunk volt. Component alapú megközelítést használtunk. A megjelenítésért és az alapvető megjelenítési logikáért a componentek felelősek. A nagyobb logikáért és a szerverrel való kommunikációért a service-ek. A model-ek valósítják meg a szerverhez küldött és szervertől kapott adatokat. Ezen kívül, használtunk guardokat és interceptorokat, biztonsági követelmények kielégítése végett.
 
-Az első lépés, a JWT alapú authentikáció implementálása volt. Ennek érdekében a bejelentkezés szervertől kapott válaszában lévő jwt tokent eltároljuk local storage-ben, néhány más, egyéb adattal együtt mint például userId vagy role. Ennek segítségével, tudunk role-tól függő feltételes megjelenítést megvalósítani, valamint szintén role függvényében guardokkal levédeni bizonyos route-okat. Az interceptorunk minden egyes szerver felé küldött kérést elkap, és a headerjébe bearer tokenként belerakja a jwt tokenünk. 
+Az security szempontból egyik jelentős lépés, a JWT alapú authentikáció implementálása volt. Ennek érdekében a bejelentkezés szervertől kapott válaszában lévő jwt tokent eltároljuk local storage-ben, néhány más, egyéb adattal együtt mint például userId vagy role. Ennek segítségével, tudunk role-tól függő feltételes megjelenítést megvalósítani, valamint szintén role függvényében guardokkal levédeni bizonyos route-okat. Az interceptorunk minden egyes szerver felé küldött kérést elkap, és a headerjébe bearer tokenként belerakja a jwt tokenünk. 
+
+Megemlíthető még a frontend validáció, mely biztosítja, hogy a felhasználó direkt visszajelzést kapjon a megadott inputok helyességéről.
+
+Az elkészült nézetek közül néhány az alábbi screenshotokon látható.
+![image](https://user-images.githubusercontent.com/26874226/205445691-584ef397-e34a-4412-be91-d0dd6c376873.png)
+![image](https://user-images.githubusercontent.com/26874226/205445765-e5f140f0-b8c9-4b6e-8fb8-556001bec99e.png)
+![image](https://user-images.githubusercontent.com/26874226/205446039-b3e5db50-a7d4-49f3-bd4f-e7f639a71c21.png)
+![image](https://user-images.githubusercontent.com/26874226/205446067-6bd7ad69-6b51-4fc0-8e83-0b2c2a9a5ef5.png)
+
 
 # Tesztelés
 ## Statikus toolok
