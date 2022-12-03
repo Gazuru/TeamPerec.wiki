@@ -91,5 +91,7 @@ A Spring szerveroldalon készültek integrációs tesztek, melyekkel a rendszer 
 * CAFF entitás törlése a szerverről
 * CAFF-hoz komment létrehozás
 * Kommentek törlése
+* Felhasználók listázása
+* Egy adott felhasználó lekérdezése
 
 A tesztek megvalósításához a RESTAssured könyvtárat használjuk, amely hasznos segédfüggvényeket biztosít integrációs tesztek írásához Java környezetben. Az tesztek nem a MySQL adatbázist használják, hanem egy in-memory H2 adatbázist. Az egyes tesztek előtt egy inticializációs lépés fut le, ahol a bejelentkezési folyamat zajlik le.
