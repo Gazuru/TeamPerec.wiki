@@ -26,8 +26,7 @@ A backend futtatásához a következő függőségekre van szükség, ehhez a li
 - [Java JDK 18](https://jdk.java.net/19/)
 - [Maven](https://maven.apache.org/download.cgi)
 
-Ezek megléte után futtatható a backend a következő parancsokat kiadva a /backend mappában.
-- `??`
+Ezek megléte után futtatható a backend a /backend mappát, bármilyen Java fejlesztésre alkalmas IDE-ben megnyitva, preferáltan IntelliJ IDEA.
 
 ### Megvalósítás
 A backend [SpringBoot](https://spring.io/projects/spring-boot) használatával történt. Többrétegű architektúrát valósítottunk meg, az ipari konvenciókkal összhangban. A főbb rétegek: controller, service, repository, data. A frontenddel való effektív kommunikáció érdekében DTO-k használatát is bevezettük. A kontrollerek a következő képen látható útvonalakat publikálják.
@@ -60,6 +59,8 @@ A frontend Angular 14-es verziójával készült el. Fejlesztés során szemelő
 
 Az security szempontból egyik jelentős lépés, a JWT alapú authentikáció implementálása volt. Ennek érdekében a bejelentkezés szervertől kapott válaszában lévő jwt tokent eltároljuk local storage-ben, néhány más, egyéb adattal együtt mint például userId vagy role. Ennek segítségével, tudunk role-tól függő feltételes megjelenítést megvalósítani, valamint szintén role függvényében guardokkal levédeni bizonyos route-okat. Az interceptorunk minden egyes szerver felé küldött kérést elkap, és a headerjébe bearer tokenként belerakja a jwt tokenünk. 
 
+A CAFF file-ok feltöltése során, a szerverhez küldés előtt base64 encode-oljuk a file-t. Letöltéshez base64 encode-olva kapjuk meg a szervertől és kliens oldalon alakítjuk át a kívánt bináris fájllá. Az előnézethez a szervertől egy base64 encode-olt gif-et kapunk, melyet kliens oldalon gif-fé alakítunk és megjelenítünk.
+
 Megemlíthető még a frontend validáció, mely biztosítja, hogy a felhasználó direkt visszajelzést kapjon a megadott inputok helyességéről.
 
 Az elkészült nézetek közül néhány az alábbi screenshotokon látható.
@@ -79,5 +80,3 @@ Az elkészült nézetek közül néhány az alábbi screenshotokon látható.
 Frontend releváns részei (inputok megfelelő validációja, megfelelő működés, file le- és feltöltés) manuális tesztelésen estek át. Ez az implementáció során folyamatosan, valamint a teljes frontend elkészülésekor történt.
 ## [Dinamikus toolok](https://github.com/Gazuru/TeamPerec/wiki/Nat%C3%ADv-CAFF-parser-dokument%C3%A1ci%C3%B3)
 A linken található bővebb leírása a dimanikus toolok használatának.
-# Összegzés
-I enjoy 😂
