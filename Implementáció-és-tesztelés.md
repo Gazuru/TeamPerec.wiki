@@ -30,7 +30,20 @@ Ezek megléte után futtatható a backend a következő parancsokat kiadva a /ba
 - `??`
 
 ### Megvalósítás
+A backend [SpringBoot](https://spring.io/projects/spring-boot) használatával történt. Többrétegű architektúrát valósítottunk meg, az ipari konvenciókkal összhangban. A főbb rétegek: controller, service, repository, data. A frontenddel való effektív kommunikáció érdekében DTO-k használatát is bevezettük. A kontrollerek a következő képen látható útvonalakat publikálják.
 
+<p align = "center">
+<img src="https://user-images.githubusercontent.com/26874226/205449295-e67b40f7-3298-42ec-9c3d-bc09603a7694.png" width="500">
+</p>
+
+Az authentikációt JWT segítségével valósítottuk meg, mely remekül együtt tud működni a Spring Security-val. Biztonsági szempontból fontos megemlíteni, hogy a JPA eleve kivédi az SQL injection általi támadásokat. A kontrollerek által publikált útvonalak, a login és register kivételével, authentikációhoz vannak kötve, valamint a releváns útvonalak felhasználói role védelemmel is el vannak látva. Az authentikációt a HTTP request headerben található bearer tokenben található JWT token segítségével valósítjuk meg.
+
+A natív komponenst, környezettől(linux vagy windows) függően a caff_parser vagy caff_parser.exe, a make-elt executable futtatásával érjük el.
+
+Az adatstruktúra megvalósításához JPA-t használtunk, mely a modelekben elhelyezett megfelelő annotációk segítségével mapeli az objektumokat sql struktúrákba. Érdemes megemlíteni, hogy a CAFF entitás esetén, maga a caff file és a hozzá tartozó gif preview is base64 encode-olva van tárolva. A user entitásnál, a biztonsági szempontból érzékeny password hashelve van tárolva. Az alkalmazás adatstruktúrája a következő képen látható.
+<p align = "center">
+<img src="https://user-images.githubusercontent.com/26874226/205448363-cba75247-aa56-4f9a-bb13-05777a51283d.png" width="500">
+</p>
 
 ## Frontend
 ### Setup
@@ -50,12 +63,12 @@ Az security szempontból egyik jelentős lépés, a JWT alapú authentikáció i
 Megemlíthető még a frontend validáció, mely biztosítja, hogy a felhasználó direkt visszajelzést kapjon a megadott inputok helyességéről.
 
 Az elkészült nézetek közül néhány az alábbi screenshotokon látható.
-![image](https://user-images.githubusercontent.com/26874226/205445691-584ef397-e34a-4412-be91-d0dd6c376873.png)
-![image](https://user-images.githubusercontent.com/26874226/205445765-e5f140f0-b8c9-4b6e-8fb8-556001bec99e.png)
-![image](https://user-images.githubusercontent.com/26874226/205446039-b3e5db50-a7d4-49f3-bd4f-e7f639a71c21.png)
-![image](https://user-images.githubusercontent.com/26874226/205446067-6bd7ad69-6b51-4fc0-8e83-0b2c2a9a5ef5.png)
-
-
+<p align = "center">
+<img src="https://user-images.githubusercontent.com/26874226/205445691-584ef397-e34a-4412-be91-d0dd6c376873.png" width="500">
+<img src="https://user-images.githubusercontent.com/26874226/205445765-e5f140f0-b8c9-4b6e-8fb8-556001bec99e.png" width="500">
+<img src="https://user-images.githubusercontent.com/26874226/205446039-b3e5db50-a7d4-49f3-bd4f-e7f639a71c21.png" width="500">
+<img src="https://user-images.githubusercontent.com/26874226/205446067-6bd7ad69-6b51-4fc0-8e83-0b2c2a9a5ef5.png" width="500">
+</p>
 # Tesztelés
 ## Statikus toolok
 [SonarLinttel](https://docs.sonarcloud.io/improving/sonarlint/) történt a kód statikus tesztelése, ez minden egyes commit esetén futtatásra került, így a jelzett eredmények függvényében javításra került a kód folyamatosan. 
