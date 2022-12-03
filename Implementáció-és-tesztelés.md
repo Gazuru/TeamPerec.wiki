@@ -64,3 +64,4 @@ Frontend releváns részei (inputok megfelelő validációja, megfelelő működ
 ## [Dinamikus toolok](https://github.com/Gazuru/TeamPerec/wiki/Nat%C3%ADv-CAFF-parser-dokument%C3%A1ci%C3%B3)
 A linken található bővebb leírása a dimanikus toolok használatának.
 # Összegzés
+I enjoy 😂
