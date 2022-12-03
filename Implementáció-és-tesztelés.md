@@ -27,15 +27,21 @@ Ezt követően GUI vagy CLI segítségével csatlakozni kell a szerverre és lé
 
 ## Frontend
 ### Setup
-A frontend futtatásához a következő függőségekre van szükségünk.
+A frontend futtatásához a következő függőségekre van szükségünk, ehhez a linkekre kattintva érhető el dokumentáció.
 - [Node.js + npm](https://nodejs.org/en/docs/)
 - [Angular CLI](https://angular.io/guide/setup-local)
 
-### Megvalósítás
+Ezek megléte esetén futtatható a frontend az alábbi parancsok kiadásával a /frontend mappában.
+- `npm install`
+- `ng serve`
 
+### Megvalósítás
+A frontend Angular 14-es verziójával készült el. Fejlesztés során szemelőtt tartottuk az Angular konvenciókat és paradigmákat. Ezen kívül a logikus és magától értetődő felület megvalósítása is célunk volt. Component alapú megközelítést használtunk. A megjelenítésért és az alapvető megjelenítési logikáért a componentek felelősek. A nagyobb logikáért és a szerverrel való kommunikációért a service-ek. A model-ek valósítják meg a szerverhez küldött és szervertől kapott adatokat. Ezen kívül, használtunk guardokat és interceptorokat, biztonsági követelmények kielégítése végett.
+
+Az első lépés, a JWT alapú authentikáció implementálása volt. Ez
 
 # Tesztelés
 ## Statikus toolok
-## Dinamikus toolok
+## [Dinamikus toolok](https://github.com/Gazuru/TeamPerec/wiki/Nat%C3%ADv-CAFF-parser-dokument%C3%A1ci%C3%B3)
 
 # Összegzés
