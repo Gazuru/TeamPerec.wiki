@@ -55,5 +55,5 @@ Az elkészült nézetek közül néhány az alábbi screenshotokon látható.
 ## Manuális tesztelés
 Frontend releváns részei (inputok megfelelő validációja, megfelelő működés, file le- és feltöltés) manuális tesztelésen estek át. Ez az implementáció során folyamatosan, valamint a teljes frontend elkészülésekor történt.
 ## [Dinamikus toolok](https://github.com/Gazuru/TeamPerec/wiki/Nat%C3%ADv-CAFF-parser-dokument%C3%A1ci%C3%B3)
-
+A linken található bővebb leírása a dimanikus toolok használatának.
 # Összegzés
