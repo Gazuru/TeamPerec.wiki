@@ -38,7 +38,7 @@ Ezek megléte esetén futtatható a frontend az alábbi parancsok kiadásával a
 ### Megvalósítás
 A frontend Angular 14-es verziójával készült el. Fejlesztés során szemelőtt tartottuk az Angular konvenciókat és paradigmákat. Ezen kívül a logikus és magától értetődő felület megvalósítása is célunk volt. Component alapú megközelítést használtunk. A megjelenítésért és az alapvető megjelenítési logikáért a componentek felelősek. A nagyobb logikáért és a szerverrel való kommunikációért a service-ek. A model-ek valósítják meg a szerverhez küldött és szervertől kapott adatokat. Ezen kívül, használtunk guardokat és interceptorokat, biztonsági követelmények kielégítése végett.
 
-Az első lépés, a JWT alapú authentikáció implementálása volt. Ez
+Az első lépés, a JWT alapú authentikáció implementálása volt. Ennek érdekében a bejelentkezés szervertől kapott válaszában lévő jwt tokent eltároljuk local storage-ben, néhány más, egyéb adattal együtt mint például userId vagy role. Ennek segítségével, tudunk role-tól függő feltételes megjelenítést megvalósítani, valamint szintén role függvényében guardokkal levédeni bizonyos route-okat. Az interceptorunk minden egyes szerver felé küldött kérést elkap, és a headerjébe bearer tokenként belerakja a jwt tokenünk. 
 
 # Tesztelés
 ## Statikus toolok
