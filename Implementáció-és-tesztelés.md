@@ -35,7 +35,7 @@ A backend [SpringBoot](https://spring.io/projects/spring-boot) használatával t
 <img src="https://user-images.githubusercontent.com/26874226/205449295-e67b40f7-3298-42ec-9c3d-bc09603a7694.png" width="500">
 </p>
 
-Az authentikációt JWT segítségével valósítottuk meg, mely remekül együtt tud működni a Spring Security-val. Biztonsági szempontból fontos megemlíteni, hogy a JPA eleve kivédi az SQL injection általi támadásokat. A kontrollerek által publikált útvonalak, a login és register kivételével, authentikációhoz vannak kötve, valamint a releváns útvonalak felhasználói role védelemmel is el vannak látva. Az authentikációt a HTTP request headerben található bearer tokenben található JWT token segítségével valósítjuk meg.
+Az authentikációt JWT segítségével valósítottuk meg, mely remekül együtt tud működni a Spring Security-val. Biztonsági szempontból fontos megemlíteni, hogy a JPA eleve kivédi az SQL injection általi támadásokat. A kontrollerek által publikált útvonalak, a login és register kivételével, authentikációhoz vannak kötve, valamint a releváns útvonalak felhasználói role védelemmel is el vannak látva. Az authentikációt a HTTP request headerben található bearer tokenben található JWT token segítségével valósítjuk meg. Továbbá, https útvonalakat használunk, kliens-szerver kommunikáció során.
 
 A natív komponenst, környezettől(linux vagy windows) függően a caff_parser vagy caff_parser.exe, a make-elt executable futtatásával érjük el.
 
