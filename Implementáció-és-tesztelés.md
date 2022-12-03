@@ -51,6 +51,9 @@ Az elkészült nézetek közül néhány az alábbi screenshotokon látható.
 
 # Tesztelés
 ## Statikus toolok
+[SonarLinttel](https://docs.sonarcloud.io/improving/sonarlint/) történt a kód statikus tesztelése, ez minden egyes commit esetén futtatásra került, így a jelzett eredmények függvényében javításra került a kód folyamatosan. 
+## Manuális tesztelés
+Frontend releváns részei (inputok megfelelő validációja, megfelelő működés, file le- és feltöltés) manuális tesztelésen estek át. Ez az implementáció során folyamatosan, valamint a teljes frontend elkészülésekor történt.
 ## [Dinamikus toolok](https://github.com/Gazuru/TeamPerec/wiki/Nat%C3%ADv-CAFF-parser-dokument%C3%A1ci%C3%B3)
 
 # Összegzés
