@@ -44,6 +44,9 @@ Az adatstruktúra megvalósításához JPA-t használtunk, mely a modelekben elh
 <img src="https://user-images.githubusercontent.com/26874226/205448363-cba75247-aa56-4f9a-bb13-05777a51283d.png" width="500">
 </p>
 
+### Jelszó brute-force védelem
+A jelszófeltörés veszélyének csökkenétésre van egy brute-force elleni mechanizmusunk is, ami adott számú sikertelen próbálkozás után felfüggeszti az adott ip-ről való további bejelentkezési kísérleteket egy bizonyos időre.
+
 ## Frontend
 ### Setup
 A frontend futtatásához a következő függőségekre van szükségünk, ehhez a linkekre kattintva érhető el dokumentáció.
