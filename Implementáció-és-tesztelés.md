@@ -63,12 +63,16 @@ Az security szempontból egyik jelentős lépés, a JWT alapú authentikáció i
 Megemlíthető még a frontend validáció, mely biztosítja, hogy a felhasználó direkt visszajelzést kapjon a megadott inputok helyességéről.
 
 Az elkészült nézetek közül néhány az alábbi screenshotokon látható.
-<p align = "center">
+<div align = "center">
+<div>
 <img src="https://user-images.githubusercontent.com/26874226/205445691-584ef397-e34a-4412-be91-d0dd6c376873.png" width="500">
 <img src="https://user-images.githubusercontent.com/26874226/205445765-e5f140f0-b8c9-4b6e-8fb8-556001bec99e.png" width="500">
+</div>
+<div>
 <img src="https://user-images.githubusercontent.com/26874226/205446039-b3e5db50-a7d4-49f3-bd4f-e7f639a71c21.png" width="500">
 <img src="https://user-images.githubusercontent.com/26874226/205446067-6bd7ad69-6b51-4fc0-8e83-0b2c2a9a5ef5.png" width="500">
-</p>
+</div>
+</div>
 # Tesztelés
 ## Statikus toolok
 [SonarLinttel](https://docs.sonarcloud.io/improving/sonarlint/) történt a kód statikus tesztelése, ez minden egyes commit esetén futtatásra került, így a jelzett eredmények függvényében javításra került a kód folyamatosan. 
